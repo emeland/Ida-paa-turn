@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "Ida skal på turn",
+  "short_name": "Ida på turn",
+  "description": "Et norsk barnespill i 3D med 23 minispill. Alt sies høyt, så ingen trenger å kunne lese.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#6a35d8",
+  "theme_color": "#6a35d8",
+  "categories": ["games", "kids", "education"],
+  "icons": [
+    {"src": "ikoner/ikon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "ikoner/ikon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "ikoner/maske-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+    {"src": "ikoner/maske-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "screenshots": [
+    {"src": "ikoner/skjerm-mobil-1.jpg", "sizes": "780x1560", "type": "image/jpeg", "form_factor": "narrow", "label": "Kartet"},
+    {"src": "ikoner/skjerm-mobil-2.jpg", "sizes": "780x1560", "type": "image/jpeg", "form_factor": "narrow", "label": "Planetene"},
+    {"src": "ikoner/skjerm-mobil-3.jpg", "sizes": "780x1560", "type": "image/jpeg", "form_factor": "narrow", "label": "Hoppetau"},
+    {"src": "ikoner/skjerm-nettbrett.jpg", "sizes": "1640x1180", "type": "image/jpeg", "form_factor": "wide", "label": "Dyreorkesteret"}
+  ]
+}

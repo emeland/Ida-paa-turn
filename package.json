@@ -1,0 +1,8 @@
+{
+  "name": "ida-paa-turn",
+  "private": true,
+  "type": "module",
+  "scripts": { "bygg": "node bygg.mjs" },
+  "dependencies": { "three": "0.188.0" },
+  "devDependencies": { "esbuild": "0.28.2" }
+}
