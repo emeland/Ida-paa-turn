@@ -1,10 +1,10 @@
 // Laget av bygg.mjs. Ikke rediger sw.js for hånd.
 // Hver fil lagres under sin egen sjekksum, så en oppdatering bare henter filene som er endret.
-const VERSJON = '67edec38';
+const VERSJON = '1ce98074';
 const FILER = {
  "index.html": "8e34de45ff35",
  "game.js": "74c3ab854c08",
- "manifest.webmanifest": "ab2755e9fe70",
+ "manifest.webmanifest": "a9830cdd7e83",
  "lydfiler/m_bag.mp3": "a841a090590e",
  "lydfiler/m_dream.mp3": "a752ee6821f5",
  "lydfiler/m_fly.mp3": "2e5e121d65da",
