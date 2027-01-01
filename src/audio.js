@@ -1,7 +1,7 @@
 import V from '../voice.json';import SN from '../sound.json';
 export const lines=V;const L=SN.loops,X=SN.sfx,MV=.5,SV=.6,VV=1.35;
 let ac,mg,sg,vg,vbuf,sbuf,cur=null,mus=null,want=null,muted=false;const mb={};
-const load=f=>fetch(f).then(r=>r.arrayBuffer()).then(b=>new Promise((y,n)=>ac.decodeAudioData(b,y,n)));
+const load=f=>fetch('lydfiler/'+f).then(r=>r.arrayBuffer()).then(b=>new Promise((y,n)=>ac.decodeAudioData(b,y,n)));
 export function unlock(){if(ac){if(ac.state!=='running')ac.resume();return}const A=window.AudioContext||window.webkitAudioContext;if(!A)return;ac=new A({latencyHint:'playback'});ac.resume?.();const mk=v=>{const g=ac.createGain();g.gain.value=v;g.connect(ac.destination);return g};mg=mk(MV);sg=mk(SV);vg=mk(VV);
  load('voice.mp3').then(b=>vbuf=b).catch(()=>{});load('sfx.mp3').then(b=>sbuf=b).catch(()=>{});setMute(muted);if(want){const w=want;want=null;music(w)}}
 export const setMute=m=>{muted=m;if(ac)[[mg,MV],[sg,SV],[vg,VV]].forEach(([g,v])=>{g.gain.cancelScheduledValues(0);g.gain.setValueAtTime(m?0:v,ac.currentTime)})};

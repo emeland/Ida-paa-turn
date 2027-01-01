@@ -1,4 +1,4 @@
-// Laget av bygg.mjs. Ikke rediger docs/sw.js for hånd.
+// Laget av bygg.mjs. Ikke rediger sw.js for hånd.
 // Hver fil lagres under sin egen sjekksum, så en oppdatering bare henter filene som er endret.
 const VERSJON = '__VERSJON__';
 const FILER = __FILER__;

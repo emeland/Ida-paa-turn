@@ -22,12 +22,12 @@ npm install
 npm run bygg
 ```
 
-Koden ligger i `src/`. Byggingen legger det ferdige spillet i `docs/`, som GitHub Pages viser fram. Ikke rediger `docs/game.js`, `docs/index.html` eller `docs/sw.js` for hånd.
+Koden ligger i `src/`. Byggingen legger det ferdige spillet i rotmappen, som GitHub Pages viser fram (`main`, `/ (root)`). Ikke rediger `game.js`, `index.html` eller `sw.js` i rotmappen for hånd.
 
 | Mappe | Innhold |
 |---|---|
 | `src/` | Spillet |
-| `docs/` | Ferdig bygget spill, lyd og ikoner |
+| `lydfiler/`, `ikoner/` | Lyd og ikoner som spillet bruker |
 | `lyd/` | Skript som lager musikk og lydeffekter |
 | `grafikk/` | Kildene til logo og ikon |
 
